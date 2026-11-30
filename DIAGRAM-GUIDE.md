@@ -1,29 +1,27 @@
-# Explain the paper's figures
+# Choose the visual that explains the idea
 
-**Original overview → focused panel → visible case → clear explanation.**
+**Make the task visible. Track the same case. Show what changes.**
 
-![Current production workflow](assets/readme/workflow-dark.svg)
+![Production workflow artwork](assets/readme/workflow-dark.svg)
 
-## Current workflow
+| Visual role | Use | Keep clear |
+|---|---|---|
+| Application scene | A generated illustration when it explains the setting or motivation. | Hypothetical identity; no invented empirical event or photograph claim. |
+| Analytical teaching example | Editable matrices, counterexamples, equations or state changes. | Assumptions and illustrative values, separate from measurements. |
+| Mechanism | A readable source figure or a faithful native explanation. | Actual operations, dependencies, dimensions and source. |
+| Experimental comparison | A fixed-versus-changed diagram and verified-data chart or table. | Comparator, units, sample, uncertainty and claim scope. |
 
-1. **Select the source.** Verify the paper version and figure/table number. Prefer author-provided originals or material from the same-version PDF.
-2. **Reuse the template.** Place the source in the approved figure frame, preserving its aspect ratio. Reuse the original overview or zoom into a faithful original panel.
-3. **Unfold the explanation.** Keep positions stable. At each step explain the input, operation, output, state and condition. Make the case’s meaningful change visible with necessary editable phrases: faithfully sourced or clearly hypothetical. Preserve original edges, labels, axes, units and comparison groups.
-4. **Write the notes.** Record what to point at, how to read it, the transition, limitations and exact source. After edits or crops, synchronize these directions with the final image. Check projection-size readability.
+Use source figures and faithful crops when they already explain the point. Recompose verified data when it improves reading. Do not guess missing values or use an image model to manufacture numbers, axes or evidence.
 
-Content figures use only original paper figures, tables and faithful crops. When the paper has no suitable figure, use a large-text page with spoken detail in notes. Do not generate illustrations or redraw mechanisms/results for a new talk.
+Keep object identities and colors stable across steps. Precise labels and analytical objects belong in editable layers. Notes record sources, reading order and limitations; after edits, synchronize them with the final frame. Inspect readability at presentation size and rerender corrected pages.
 
-Slide titles, conclusions and necessary short labels remain editable. Embedded paper images retain their original content; PNG labels are rasterized.
+Image generation uses the available tool when appropriate; no model weights or API adapter are bundled. It is one visual option, not a required step for every figure.
 
-## Reference archive
+## Historical reference
 
-![Dark README adaptation of the historical retrieval teaching example; candidate order is illustrative.](assets/readme/retrieval-dark.svg)
+![Dark adaptation of an archived retrieval teaching example; candidate order is illustrative.](assets/readme/retrieval-dark.svg)
 
-[See the actual historical figure and full slide](EXAMPLES.md).
-
-The approved ReasoningBank deck combined a stationary overview, native explanation and embedded teaching figures. The figure above is a README adaptation of that historical example. Its query candidates, ordering and atom wording were teaching choices; the ranking was not measured.
-
-Current talks reuse the layout with the new paper's own figures. The archived ImageGen prompt below documents how the original example was made; it is not the current production default. No image model or API adapter is bundled.
+[Actual archived figure and slide](EXAMPLES.md). This ReasoningBank example combines an original overview, native explanation and a generated teaching illustration. Its candidate order was not measured. The record below preserves how that historical asset was made.
 
 <details>
 <summary>Historical ImageGen prompt · exact production text</summary>
@@ -51,6 +49,6 @@ Actual assets from the final 43-page ReasoningBank presentation. The first-purch
 
 The generated image was cropped to **2172 × 370 px** at `(0,180)` to remove unused margins. Slide 15 contains it within `x=.65, y=4.82, w=12, h=2.28 in`, preserving its aspect ratio rather than stretching it. The skill retains this exact final crop as `assets/image-references/teaching-retrieval.png`.
 
-This is an archival production record. Current talks reuse the template layout with figures from the paper being presented; this historical prompt does not authorize new generated content figures.
+This is an archival production record. The visual-role rules above govern new work; the historical prompt is not a universal diagram recipe.
 
 </details>

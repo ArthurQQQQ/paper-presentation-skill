@@ -1,6 +1,6 @@
-# Actual reference examples
+# Historical reference examples
 
-From the approved 43-page ReasoningBank presentation. These are historical reference pages, not a newly generated paper deck. Teaching cases are illustrative. Current talks reuse these layouts with only the presented paper's original figures/tables or faithful crops; historical generated illustrations document the source deck rather than the current default.
+Actual pages from the historical 43-page ReasoningBank presentation, retained for reference. These are not an RPT/GFT source or a new GFT skill-run. Teaching cases are illustrative. New talks choose source figures, generated scenes, native teaching diagrams or verified-data evidence by purpose; the selected reference controls the visual style.
 
 ## Mechanism + worked example
 
@@ -30,7 +30,7 @@ From the approved 43-page ReasoningBank presentation. These are historical refer
 
 <img src="showcase-experiment.png" width="100%" alt="Actual failure-learning evidence slide with the comparison and its limits.">
 
-**Historical production:** source-based experimental evidence, a readable comparison and a bounded conclusion. Current talks preserve the presented paper's original result figures and tables.
+**Historical production:** source-based experimental evidence, a readable comparison and a bounded conclusion. New evidence layouts may reuse originals or faithfully reorganize verified values with their conditions and sources.
 
 ## Open a discussion
 

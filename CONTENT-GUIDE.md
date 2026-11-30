@@ -1,65 +1,38 @@
-# Build the argument first
+# Teach the paper
 
-**Problem → essential background → idea → mechanism → evidence → limits**
+**Scene → visible task → difficulty → mechanism → controlled evidence → answer or next test.**
 
-A sequence of understanding, not a fixed slide count.
+This is a sequence of understanding, not a fixed set of chapters or slide count.
 
 ## Start with paper + time
 
-Reuse supplied inputs; ask only for what is missing. Explain the learning goal, depth, timed structure and backup choices, then continue. [Duration examples](DURATION-GUIDE.md).
+Ask only for missing inputs. Infer whether the request is a paper talk, proposal or advisor update; briefly explain the central question, depth and time budget. Name and branding can follow. [Duration examples](DURATION-GUIDE.md).
 
 ## Choose what belongs
 
-| Keep it in… | When… |
+| Place | Purpose |
 |---|---|
-| Main talk | It supports or changes the central claim. |
-| A short bridge | The next idea needs it. |
-| Backup | It helps a follow-up, but the argument stands without it. |
-| Omit | It repeats information or serves another question. |
+| Main | Supports or changes the central claim. |
+| Bridge | Supplies the next idea's missing prerequisite. |
+| Backup | Answers follow-ups while leaving the main argument complete. |
+| Omit | Repeats information or serves another question. |
 
-Keep conditions and counterevidence that could change the conclusion visible.
+Keep decisive conditions and counterevidence in the main argument. Expand into a wider topic only when purpose, sources and time support it.
 
-## Background: only the missing prerequisites
+## Make the object and change visible
 
-Work backward from the mechanism and evidence. Add what the audience needs; subtract what they already know. A concrete failure or minimal baseline creates the need for the idea.
+Use one case, with stable names, symbols and colors. Show the task before its notation. A small counterexample can make an abstract difficulty concrete; the mechanism then shows how it is addressed. For each step, identify the input, operation and output. Choose a readable original figure or a faithful native teaching diagram. Label hypothetical cases and analytical examples; never invent logged outputs.
 
-## Mechanism: follow the original figure
+## Let experiments answer the question
 
-Start with the paper's overview. Explain input, operation, output and state through the same figure or its original panels. Keep the figure position stable across focused pages. Make the case’s key input, candidate or state change visible with the original figure and necessary editable phrases. Use a faithful source case or clearly label a hypothetical teaching path; do not invent recorded outputs or measured scores.
+Show what stays fixed, what changes, the comparator and the metric direction before reading a result. Separate refits, source restrictions, proxy signals and outcome gains. Native charts or tables may reorganize verified values; preserve units, denominators, uncertainty types and the source's claim scope. [Visual choices](DIAGRAM-GUIDE.md).
 
-<img src="assets/readme/workflow-dark.svg" width="100%" alt="Use the paper and duration, original template, paper figures, and speaker notes.">
+## Close the argument
 
-[Figure workflow →](DIAGRAM-GUIDE.md)
+A paper talk answers the opening question within the evidence's limits. A proposal or advisor update also names the unresolved question and a discriminating next test. Planned tests are not completed results.
 
-## Evidence: one question per figure
+## Revise twice
 
-| Question | Select from the paper |
-|---|---|
-| Does it help? | The main comparison and its baseline. |
-| Which component matters? | A relevant ablation. |
-| What does it cost? | Reported resource/quality evidence. |
-| Where does it fail? | A source case, robustness figure or subgroup analysis. |
+First read the final sequence and notes as a new listener. Then inspect every rendered slide for type hierarchy, wrapping, figure labels and spacing. Fix actual problems, rerender and inspect the changed pages. After cuts, crops or reordering, synchronize notes, pointers, backup references and timing.
 
-Use original figures, tables or faithful crops. Preserve labels, axes, units, comparison groups and conditions. Do not redraw or generate content figures. When no suitable original exists, use a large-text takeaway and speaker notes, or omit the material.
-
-[Actual reference slides →](EXAMPLES.md)
-
-## Scope and conclusion
-
-Expand beyond the paper only when the audience goal, time and sources support it. End at a concrete evidence boundary, with a question and a comparison that could resolve it.
-
-## Cover and notes
-
-Once the structure is set, confirm any missing presenter name and school before the cover. Offer applicable prior settings as clearly sourced choices. Continue the body while waiting; users may edit one item, use another institution or omit branding. Details, reading steps and precise sources go in each slide's notes.
-
-Reuse the original template's large type, spacing, figure frames and light palette. Split dense content instead of shrinking it.
-
-## Review the argument first
-
-Read the slide sequence and notes as a first-time listener, separately from typography review. Bridge concepts and metric directions before using them. Distinguish evaluation protocols, cohorts and uncertainty types; keep conclusions within the actual comparison’s scope. After edits or crops, synchronize the notes, figure-reading directions and timing with the final images. [Content review](skill/references/content-review.md).
-
-## Review the actual slides
-
-Inspect the whole-deck rhythm, then read every rendered slide at a consistent viewing size. Check title/body hierarchy, weight, line breaks, spacing and effective figure-label size. Fix visible issues, render again and inspect the corrected pages. A successful export or contact sheet alone is insufficient. [Typography review](skill/references/typography-review.md).
-
-[Download the complete skill](https://github.com/ArthurQQQQ/paper-presentation-skill/releases/tag/v1.4.0)
+[Content review](skill/references/content-review.md) · [Typography review](skill/references/typography-review.md) · [Complete skill](https://github.com/ArthurQQQQ/paper-presentation-skill/releases/tag/v2.0.0)

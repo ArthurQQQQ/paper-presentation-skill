@@ -1,8 +1,10 @@
-# 保留源与中间页索引
+# 历史ReasoningBank源与中间页索引
+
+本页记录旧参考资产；当前RPT/GFT风格和本次指定模板的优先级见 [视觉规范](visual-system.md)。历史资产完整保留。
 
 ## 哪个版本
 
-唯一模板源是 `../assets/reference.pptx`，来自Arthur确认的最终交付，原文件名为`ReasoningBank-Agent-Memory-Presentation.pptx`。
+保留的历史ReasoningBank模板源是 `../assets/reference.pptx`，来自Arthur确认的最终交付，原文件名为`ReasoningBank-Agent-Memory-Presentation.pptx`。
 
 源文件最终修改时间为 2026-11-13，31,980,311 bytes。43 页（40 正片 + 3 备份含分隔页）。`../assets/reference.pdf` 是该版已有的配套渲染；`../assets/preview.png` 是首张实际页面的已有渲染。
 
@@ -32,7 +34,7 @@
 
 2026-11-17扩展：`assets/pages/01.png`–`43.png`保留所有页面的已有渲染，`references/page-by-page.md`逐页说明优点、改进和可迁移方法。8、9、10、12使用`qa-mechanism`，11使用最后的`judge-slide-11.png`，13–15和22使用`qa-presentation`，其他使用后续未改的`qa-titles`。最终PPTX的逐页原生文字与备注另在本次任务内容检查记录中核对。没有重新渲染。
 
-`assets/image-references/` 保存原稿使用过的教学和概念插图，`diagram-original-prompt.md` 保存当时的检索图 prompt。这些是制作档案。新稿以 [原图选用](image-playbook.md) 为准。
+`assets/image-references/` 保存原稿使用过的教学和概念插图，`diagram-original-prompt.md` 保存当时的检索图 prompt。这些是制作档案。新稿按 [当前图型策略](image-playbook.md) 选择原图、教学图或可编辑证据；本页不设新稿默认风格。
 
 - 最终 PPTX 与 PDF 原样保留。PPTX 内含讲者备注、原图和内嵌媒体；这些内容用于理解与版式参照，不自动成为下一报告的事实。
 - 原作者制作路径 `build-deck.cjs`、`mechanism-revision.cjs` 的几何与色彩用来提取视觉规格。未把带有旧绝对依赖的构建脚本当作可移植生成器。
