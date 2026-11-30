@@ -1,7 +1,7 @@
 interface:
-  display_name: "Academic Research Slides"
-  short_description: "Paper-to-talk logic, teaching visuals and evidence"
+  display_name: "Presentation Ready Slide Maker"
+  short_description: "Scenario-routed slides with large visuals and readable type"
   icon_large: "./assets/preview.png"
-  default_prompt: "Use $artifact-template-reasoningbank-research-slides to turn my paper and speaking/Q&A time into an academic talk or proposal. Build a question-led story with a visible continuous example, choose source figures or faithful teaching visuals, follow my latest reference style, and revise both content and rendered typography before delivery."
+  default_prompt: "Use $artifact-template-reasoningbank-research-slides to make my presentation. Ask the use case, audience and time if missing, choose the matching business/training, humanities/arts or academic approach, and use large visuals and text with one main headline and no subtitles or small headings. Review the content and every rendered slide before delivery."
 policy:
   allow_implicit_invocation: true

@@ -1,11 +1,18 @@
 # Choose the visual that explains the idea
 
-**Make the task visible. Track the same case. Show what changes.**
+**Choose the visual for the scenario and the audience's question.**
 
 ![Production workflow artwork](assets/readme/workflow-dark.svg)
 
+| Scenario | Start with |
+|---|---|
+| Business / company training | Decisions, processes, product demonstrations and practice cases, using a supplied brand or company template. |
+| Humanities / arts / literature | Authentic works, archival images, maps, visual comparisons and short sourced excerpts. Keep it image-led; use tables only when they earn their place. |
+| Academic research | A visible task, stepwise mechanism and controlled comparison. The RPT/GFT reconstruction specification applies to this branch only. |
+
 | Visual role | Use | Keep clear |
 |---|---|---|
+| Authentic source image | Artworks, archival material, source figures or faithful detail crops. | Identity, provenance and relevant context; never present generated imagery as the source. |
 | Application scene | A generated illustration when it explains the setting or motivation. | Hypothetical identity; no invented empirical event or photograph claim. |
 | Analytical teaching example | Editable matrices, counterexamples, equations or state changes. | Assumptions and illustrative values, separate from measurements. |
 | Mechanism | A readable source figure or a faithful native explanation. | Actual operations, dependencies, dimensions and source. |
@@ -13,7 +20,9 @@
 
 Use source figures and faithful crops when they already explain the point. Recompose verified data when it improves reading. Do not guess missing values or use an image model to manufacture numbers, axes or evidence.
 
-Keep object identities and colors stable across steps. Precise labels and analytical objects belong in editable layers. Notes record sources, reading order and limitations; after edits, synchronize them with the final frame. Inspect readability at presentation size and rerender corrected pages.
+Keep object identities and colors stable across steps. Precise labels and analytical objects belong in editable layers. Use one main headline and a large visual, without subtitles, kickers, eyebrows or decorative small headings. Required figure labels must be large enough to read at presentation size. If a source figure is too dense, crop, zoom or split it faithfully; put the complete dense source in notes or attachments instead of shrinking it. Q&A slides use the same large type.
+
+Notes record sources, reading order, illustrative status and limitations; after edits, synchronize them with the final frame. Inspect every rendered slide at presentation size and rerender corrected pages.
 
 Image generation uses the available tool when appropriate; no model weights or API adapter are bundled. It is one visual option, not a required step for every figure.
 
@@ -49,6 +58,6 @@ Actual assets from the final 43-page ReasoningBank presentation. The first-purch
 
 The generated image was cropped to **2172 × 370 px** at `(0,180)` to remove unused margins. Slide 15 contains it within `x=.65, y=4.82, w=12, h=2.28 in`, preserving its aspect ratio rather than stretching it. The skill retains this exact final crop as `assets/image-references/teaching-retrieval.png`.
 
-This is an archival production record. The visual-role rules above govern new work; the historical prompt is not a universal diagram recipe.
+This is an archival production record. The scenario and readability rules above govern new work; this academic prompt is not a universal diagram recipe or a business/arts template.
 
 </details>

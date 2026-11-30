@@ -1,6 +1,6 @@
 # 历史ReasoningBank源与中间页索引
 
-本页记录旧参考资产；当前RPT/GFT风格和本次指定模板的优先级见 [视觉规范](visual-system.md)。历史资产完整保留。
+本页记录旧参考资产；当前场景视觉和本次指定模板的优先级见 [视觉规范](visual-system.md)。历史资产完整保留。
 
 ## 哪个版本
 
@@ -24,7 +24,7 @@
 | 14 | `assets/examples/14-bank-scope.png` | 先说明共享范围，再用同一任务例子对照 Shopping 与 Admin 的边界 |
 | 15 | `assets/examples/15-retrieval.png` | 编码→排序→载入的普遍机制在上；具体 query、候选和 atom 在下 |
 | 22 | `assets/examples/22-benchmark.png` | 大幅原论文图解释 issue→patch→tests；主体保留原证据，右下小视频入口 |
-| 24 | `assets/examples/24-main-results.png` | 短结论标题；完整比较表、指标方向和必要限定，属于证据密度例外 |
+| 24 | `assets/examples/24-main-results.png` | 历史页保留完整比较表与限定；新稿须聚焦或拆页，不再设密度例外 |
 | 28 | `assets/examples/28-failure-result.png` | 一项失败学习实验，原图+具体差异+只覆盖该比较的结论 |
 | 30 | `assets/examples/30-retrieval-result.png` | “更多不总更好”的曲线，区分取用条数与库容量 |
 | 38 | `assets/examples/38-research-map.png` | 操作如何连接表示、持续学习和环境适应；图中方向是研究关系而非实测结果 |

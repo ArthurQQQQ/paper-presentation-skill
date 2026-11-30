@@ -1,6 +1,10 @@
 # Historical reference examples
 
-Actual pages from the historical 43-page ReasoningBank presentation, retained for reference. These are not an RPT/GFT source or a new GFT skill-run. Teaching cases are illustrative. New talks choose source figures, generated scenes, native teaching diagrams or verified-data evidence by purpose; the selected reference controls the visual style.
+Actual pages from the historical 43-page ReasoningBank presentation, retained for reference. These are not an RPT/GFT source or a new GFT skill-run. Teaching cases are illustrative. New presentations choose source images, generated scenes, native diagrams or verified-data evidence by scenario and purpose.
+
+The archive demonstrates historical production, not the latest typography standard. New work uses large text without subtitles or decorative small headings; required figure labels stay readable. The RPT/GFT reconstruction specification is an academic default, not the style for every scenario.
+
+The business and humanities routes are instruction paths; this page does not claim new rendered tests or bundled reference decks for those routes. See [scenario choices](CONTENT-GUIDE.md) and [duration examples](DURATION-GUIDE.md).
 
 ## Mechanism + worked example
 

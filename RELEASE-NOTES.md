@@ -1,9 +1,9 @@
-A simpler skill for teaching a paper visually. New requirements replace the former global original-figure-only and fixed-ReasoningBank defaults.
+Presentation Ready Slide Maker adds a lightweight scenario router. The latest scenario and readability requirements replace conflicting academic-only defaults.
 
-- Follow a concrete scene through the task, difficulty, mechanism, controlled evidence and answer or next test.
-- Choose the visual by its role: source figure, generated scenario illustration, native analytical/mechanism diagram, or editable evidence from verified data. Keep hypothetical, illustrative and measured content distinct.
-- Use the selected reference first; otherwise follow the light RPT/GFT teaching specification. Recognize paper-talk, proposal and advisor-update purposes.
-- Retain separate content and rendered typography revision, with notes and timing synchronized to the final slides.
-- Display name: Academic Research Slides. Existing folder and invocation remain compatible.
+- Ask only for missing use case, audience and speaking time. Route to business/company training, humanities/arts/literature or academic research, each with its own narrative and visual approach.
+- Business prioritizes decisions, processes, demonstration and practice with a supplied company brand. Humanities prioritizes authentic works, large images, close reading and short sourced excerpts, with fewer tables. Academic talks retain concrete cases, stepwise mechanisms and evidence; the RPT/GFT reconstruction specification is their default only.
+- Use one main headline and large content. No small text, subtitles, kickers, eyebrows or decorative small headings. Split or simplify instead of shrinking; necessary figure labels remain readable. Q&A slides follow the same rules. Dense source tables and complete citations belong in notes or attachments.
+- Retain role-based visuals: authentic source images, generated illustrations, native teaching diagrams and verified-data charts. Keep illustration, analytical examples and measurements distinct. Review both the argument and every rendered page, then synchronize notes and timing.
+- Display name: Presentation Ready Slide Maker. The existing folder and invocation, `artifact-template-reasoningbank-research-slides`, remain compatible. Name, institution, reference and palette stay optional after the content plan.
 
-The full retained PPTX/PDF and pages are historical ReasoningBank archives, not an RPT/GFT source. The package supplies an RPT/GFT visual reconstruction specification; it does not include private GFT research files or claim a newly generated GFT report. Reference assets and the checksum-pinned base are preserved. No image-model weights, API adapter, personal profiles, credentials or chat traces are bundled.
+The router is an instruction workflow, not a trained routing model. Business and humanities paths do not add bundled reference-deck binaries or claim completed deck tests. The retained full PPTX/PDF and page images remain historical ReasoningBank archives, not RPT/GFT sources. The package provides an academic visual reconstruction specification without private GFT papers, decks or data. Reference assets and the checksum-pinned v1.1.0 base are preserved. No image-model weights, API adapter, personal profiles, credentials or chat traces are bundled.

@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="680" viewBox="0 0 1400 680" role="img" aria-labelledby="title desc">
-  <title id="title">Paper to Presentation</title>
-  <desc id="desc">A workflow preview: choose content, make the mechanism visible, and connect each claim to evidence. Dark README artwork, not a screenshot of generated slides.</desc>
+  <title id="title">Presentation Ready Slide Maker</title>
+  <desc id="desc">A workflow preview: match business, humanities or research to its story and visuals, then review readability. Dark README artwork, not a screenshot of generated slides.</desc>
   <rect width="1400" height="680" rx="20" fill="#0d1117"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="56" y="108" font-size="64" font-weight="700" fill="#f0f6fc">Paper <tspan fill="#79c0ff">→</tspan> Presentation</text>
-    <text x="56" y="168" font-size="30" fill="#b1bac4">A clear argument. A mechanism you can follow.</text>
+    <text x="56" y="108" font-size="64" font-weight="700" fill="#f0f6fc">Presentation Ready Slide Maker</text>
+    <text x="56" y="168" font-size="30" fill="#b1bac4">The right story. Large visuals. A talk you can give.</text>
     <line x1="56" y1="216" x2="1344" y2="216" stroke="#30363d" stroke-width="2"/>
     <rect x="56" y="258" width="380" height="300" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
     <rect x="510" y="258" width="380" height="300" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
     <rect x="964" y="258" width="380" height="300" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
-    <text x="88" y="314" font-size="30" font-weight="700" fill="#79c0ff">Choose the content</text>
-    <text x="88" y="388" font-size="32" fill="#f0f6fc">One central question</text>
-    <text x="88" y="442" font-size="26" fill="#b1bac4">Essential background</text>
-    <text x="88" y="490" font-size="26" fill="#b1bac4">A claim worth explaining</text>
+    <text x="88" y="314" font-size="30" font-weight="700" fill="#79c0ff">Match the scenario</text>
+    <text x="88" y="388" font-size="32" fill="#f0f6fc">Business / training</text>
+    <text x="88" y="442" font-size="26" fill="#b1bac4">Humanities / arts</text>
+    <text x="88" y="490" font-size="26" fill="#b1bac4">Academic research</text>
     <path d="M452 408H488M478 398L488 408L478 418" fill="none" stroke="#79c0ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="542" y="314" font-size="30" font-weight="700" fill="#79c0ff">Unfold the mechanism</text>
-    <text x="542" y="388" font-size="32" fill="#f0f6fc">Input → action → state</text>
-    <text x="542" y="442" font-size="26" fill="#b1bac4">Make the change visible</text>
-    <text x="542" y="490" font-size="26" fill="#b1bac4">One dependency at a time</text>
+    <text x="542" y="314" font-size="30" font-weight="700" fill="#79c0ff">Build the story</text>
+    <text x="542" y="388" font-size="32" fill="#f0f6fc">One central question</text>
+    <text x="542" y="442" font-size="26" fill="#b1bac4">Keep only what matters</text>
+    <text x="542" y="490" font-size="26" fill="#b1bac4">Show it with the right visual</text>
     <path d="M906 408H942M932 398L942 408L932 418" fill="none" stroke="#79c0ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="996" y="314" font-size="30" font-weight="700" fill="#79c0ff">Ground the claim</text>
-    <text x="996" y="388" font-size="32" fill="#f0f6fc">Question → evidence</text>
-    <text x="996" y="442" font-size="26" fill="#b1bac4">Readable comparisons</text>
-    <text x="996" y="490" font-size="26" fill="#b1bac4">Limits beside conclusions</text>
-    <text x="56" y="626" font-size="26" fill="#8b949e">Content first · Teaching visuals · Speaker notes</text>
+    <text x="996" y="314" font-size="30" font-weight="700" fill="#79c0ff">Make it readable</text>
+    <text x="996" y="388" font-size="32" fill="#f0f6fc">Large text + visuals</text>
+    <text x="996" y="442" font-size="26" fill="#b1bac4">No subtitles or small type</text>
+    <text x="996" y="490" font-size="26" fill="#b1bac4">Render, read and revise</text>
+    <text x="56" y="626" font-size="26" fill="#8b949e">Scenario first · Source-aware visuals · Speaker notes</text>
   </g>
 </svg>

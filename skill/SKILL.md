@@ -1,37 +1,34 @@
 ---
 name: artifact-template-reasoningbank-research-slides
-description: "Create academic paper talks, research proposals and advisor updates with question-led storytelling and visual explanations. Use for paper-to-slides requests, Academic Research Slides, the approved RPT/GFT or ReasoningBank styles, or $artifact-template-reasoningbank-research-slides. Not for writing a manuscript."
+description: "Create business presentations, company training, humanities/history/art/literature talks, and academic research slides. Use for slide-making requests or Presentation Ready Slide Maker, including its former Academic Research Slides and ReasoningBank/RPT/GFT names. Ask the use case and route to the matching narrative and visual style. Not for writing manuscripts or building websites."
 ---
 
-# Academic Research Slides
+# Presentation Ready Slide Maker
 
-把论文变成听众能跟上的报告：先让任务和困难可见，再解释机制，让实验回答开场问题。**用户最新明确要求优先；旧稿、旧提示和历史页例不恢复已被替换的规则。**
+按用途选择讲法与视觉模板，共用内容和可读性底线。这是轻量场景路由，不是训练或调用新的MoE模型。**用户最新明确要求优先；旧参考不恢复已被替换的规则。**
 
-## 主流程
+## 工作流程
 
-1. **论文与时长。** 只补缺失的论文、演讲和Q&A时间。若用户只要评估或sketch，就只分析，不生成幻灯片。
-2. **确定本次主线。** 从材料推断是论文报告还是proposal／研究更新，简述贯穿问题、内容取舍和预计时间，然后制作。按 [内容与模式](references/paper-to-talk.md) 和 [时长](references/duration-planning.md) 调整深度。
-3. **让同一案例走完。** 通常沿“具体场景 → 可见任务／目标 → 为什么难 → 方法怎样解决 → 对照证据 → 结论或下一步”推进。按依赖合并或拆页，不强制每篇都有同样章节。对象、符号和颜色跨页稳定；方法按输入、操作、输出逐步展开。
-4. **按关系选图。** 场景可用生成插画；数学、机制和实验对照可用可编辑教学图；原图适合时直接用；结果可按已核对数据重排图表。见 [图型与生成](references/image-playbook.md)、[机制与案例](references/diagram.md)、[实验证据](references/experiment-figures.md)。
-5. **完成两轮修订。** 先 [复核内容和讲述](references/content-review.md)，再 [逐页看实际渲染并修字号排版](references/typography-review.md)。改完重渲染、复看；同步备注、转场、备份页号和时长。
+1. **先问场景。** 用途尚未明确时，集中问“这次用于什么场景、给谁看、讲多久？”提供商业／培训、文史艺术、学术研究三个建议方向，接受自由描述或混合用途。已经明确的场景、听众和时间不重复问。材料是paper不代表一定做学术报告。
+2. **选择主分支。** 按 [场景路由](references/scenario-router.md) 选一个主分支，只加载本次需要的专门规则。可借用另一分支的表达手法，整稿仍保持一致的主风格；不用商业、艺术、学术三套版式拼盘。
+3. **选内容与图形。** 读取已有材料，补必要缺项。围绕听众需要理解、记住或能做什么组织主线，按 [图型策略](references/image-playbook.md) 选原图、真实作品、场景插画、教学图或核验数据图表。按 [时长](references/duration-planning.md) 取舍，不靠缩字塞满。
+4. **两轮修订后交付。** 先 [检查内容](references/content-review.md)，再 [逐页看实际画面并修排版](references/typography-review.md)。改完重渲染、复看，备注、转场、备份与时长同步。用户只要分析或sketch时不生成幻灯片。
 
-## 表达与来源
+## 场景分工
 
-- 每页回答一个主要问题。标题说清主旨，图表承担关系和证据，备注负责详细解释、读图顺序与完整来源。
-- 用可见反例或小算例解释抽象困难；用图说明实验固定什么、改变什么、比较什么。不要把本该看见的机制全藏进备注。
-- 区分论文事实、忠实改绘、教学假设、实测结果和拟议实验。示例身份在画面可见；数据、误差范围与比较条件可追溯，不编造实录、分数或结论。
-- 是否扩成general topic由目的、理解依赖、来源和时间决定；不默认扩大成领域综述。Proposal把已完成证据、缺口与下一项可检验实验分开。
+| 主场景 | 重点 | 专门规则 |
+|---|---|---|
+| 商业／公司培训 | 决策、建议、操作、案例与练习；匹配企业或职业化模板 | [商业与培训](references/business-training.md) |
+| 文史／艺术／文学 | 图片、作品、史料、空间与叙事；少字、少表格，原文重要时用大字短摘录 | [文史艺术](references/humanities-arts.md) |
+| 学术研究 | 问题、难点、机制、受控证据与下一步；可选RPT/GFT或指定研究模板 | [学术研究](references/academic-research.md) |
 
-## 风格与可选配置
+## 所有场景共用的底线
 
-本次明确选定的参考优先。未另选时采用新认可的 **RPT/GFT浅色教学风格**：大图、清楚的字级、轻量章节导航和蓝／青重点，详见 [视觉规范](references/visual-system.md)。ReasoningBank极简仍可明确选择，讲述逻辑不绑定某套模板。
+- **不用小字，不加副标题或小标题。** 一页一个主标题，加大图或少量大字内容；不放kicker、eyebrow、卡片式小标题、装饰性标签和小字脚注。封面也不另加一行副标题。图内必要的轴、节点名称、日期或术语是内容，必须同样清楚可读，不能用“标签”名义恢复小字。
+- **放不下就取舍或拆页。** 不自动缩字。关键比较、假设身份和限制融入主标题或大字正文；完整来源、长解释与密集原表进备注或独立附件。备份页也不能成为小字仓库。
+- **风格按场景选。** 本次提供的真实模板优先，但其中的小字和副标题也要按以上底线适配。没有模板时按该分支的视觉规范复建，不冒称官方模板或原件。RPT/GFT只作为学术分支默认，不套到商业或艺术报告上。
+- **事实与示意分清。** 真实作品／史料、忠实改绘、教学假设、实测、商业预测和未来计划各自可追溯。必要身份标记用可读的大字；不编造数字、引文、事件、实验或真实记录。
 
-保留的 `assets/reference.pptx`、PDF和页例是原ReasoningBank档案，**不是RPT/GFT原件**。有本次模板时复用实际源；仅有RPT规范时按规范复建可编辑版式，并如实区分复建与原件。机构、导航、页码、字体和画幅按本次参考配置，不盲套旧稿。
+[视觉规范](references/visual-system.md) 统一大字与留白；姓名、公司／学校／institution、模板、配色是 [内容确定后的可选配置](references/personalization.md)，已知设置直接用。制作与检查遵循用户环境和授权，不由skill增加资源或API权限。
 
-姓名、学校／institution、自定义模板、字号和自动配色是内容确定后的可选配置，见 [个性化](references/personalization.md)。已有设置直接沿用适用项，缺项集中补问，正文继续；不把机构信息变成开工门槛。
-
-## 交付门槛
-
-听众能认出任务、跟上一个完整机制路径，并判断证据支持到哪里；完成内容和最终逐页视觉修订，实际修复发现的问题。关键限定和图内标签可读，讲者备注与最终画面一致。预计时长不冒充实讲；没有检查到的部分如实说明。制作与检查遵循用户现行环境和授权，不由skill增加资源或API权限。
-
-用 [Presentations](plugin://presentations@openai-primary-runtime) 制作并按其流程交付。历史分析仅在查阅原稿时读 [原稿索引](references/reference-map.md)，不作为新的默认指令。
+用 [Presentations](plugin://presentations@openai-primary-runtime) 的实际制作与交付流程。包内PPTX、PDF和页例是历史ReasoningBank学术档案，不是商业或文史艺术模板，也不覆盖当前可读性规则；查原稿时才读 [索引](references/reference-map.md)。
